@@ -1,0 +1,7 @@
+{
+  "name": "Intelligent Risk Prediction MVP",
+  "description": "A comprehensive risk management platform for SMEs featuring AI-assisted policy generation, control mapping, and explainable risk analytics.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
